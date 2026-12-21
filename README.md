@@ -143,4 +143,4 @@ plugins/windows-computer-use/
 
 ## License
 
-MIT
+[MIT + NO CLAUDE (MITNC-1.0)](./LICENSE)
